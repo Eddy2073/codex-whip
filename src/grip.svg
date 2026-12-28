@@ -1,0 +1,20 @@
+<g id="handle" stroke-width="2.4" stroke="#482735" fill="none">
+ <!-- Local pivot at the end cap, with the leather loop below it. -->
+ <path d="M-3-1C-13 38 4 55 16 49C31 41 17 5 5-2" stroke="#512936" stroke-width="8.6"/>
+ <path d="M-3-1C-13 38 4 55 16 49C31 41 17 5 5-2" stroke="#c56332" stroke-width="4"/>
+ <path d="M-4 8Q-7 34 6 44" stroke="#ffbc81" stroke-width="1.6"/>
+ <path d="M-11-112L-9-142Q0-153 9-142L11-112Z" fill="url(#hide)"/>
+ <path d="M-14-120H14L18-4H-18Z" fill="url(#hide)"/>
+ <g stroke="#5c2725" opacity=".77" stroke-width="3.8">
+  <path d="m-13-111 27 20m-27 0 28 21m-29 0 29 22m-30 0 30 21m-31 0 26 18"/>
+  <path d="m13-111-27 20m28 0-28 21m29 0-30 22m30 0-31 21m32 0-26 18"/>
+ </g>
+ <path d="M-7-111L-10-14" stroke="#ffd6a7" opacity=".42" stroke-width="4.2"/>
+ <path d="M-18-109H17M-16-17H16" stroke="#3c2030" stroke-width="4"/>
+ <rect x="-18" y="-131" width="36" height="21" rx="7" fill="url(#brass)"/>
+ <path d="M-14-124Q-14-128-7-128H10" stroke="#ffffde" stroke-width="2.6"/>
+ <path d="M-12-114H12" stroke="#c36218" stroke-width="2"/>
+ <rect x="-22" y="-16" width="44" height="23" rx="8" fill="url(#brass)"/>
+ <path d="M-18-8Q-18-13-11-13H12" stroke="#fffbdc" stroke-width="2.8"/>
+ <path d="M-15 3H15" stroke="#cd681a" stroke-width="2.4"/>
+</g>

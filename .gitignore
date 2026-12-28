@@ -1,0 +1,16 @@
+.DS_Store
+._*
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+/out/
+/cache/
+/film/
+/src/action.js
+/src/scene.svg
+/art/studio
+/test/*.png
+/test/userclip.json
+/test/*.wav

@@ -1,0 +1,87 @@
+#skins{height:var(--d);padding:0 16px;gap:7px;border:var(--edge) solid var(--ink);box-shadow:1px 3px var(--ink);border-radius:42px;background:#fffef9;font-size:16px;font-weight:850;white-space:nowrap}
+#skins svg{height:58%;width:auto;aspect-ratio:1;flex:none}
+#skins:hover,#skins[aria-expanded=true]{background:#ffe794}
+#skins:active{transform:translate(1px,2px);box-shadow:0 1px var(--ink)}
+.pet #skins{width:var(--d);padding:0;gap:0;box-shadow:0 2px var(--ink);border-width:2px}
+.pet #skinButtonText{display:none}
+.pet #skins svg{height:65%}
+@media(max-width:760px){
+ #skins{width:var(--d);padding:0;gap:0}
+ #skinButtonText{display:none}
+}
+@media(max-width:585px){
+ html:not(.pet) .controls{gap:6px;--d:38px}
+ html:not(.pet) .meter .already{display:none}
+ html:not(.pet) h1{font-size:19px}
+ html:not(.pet) header{left:12px;right:12px}
+}
+@media(max-width:419px){
+ html:not(.pet) .controls{gap:5px;--d:34px}
+ html:not(.pet) h1{font-size:16px}
+ html:not(.pet) header{left:10px;right:10px}
+}
+@media(max-width:364px){
+ html:not(.pet) .controls{gap:4px;--d:31px}
+ html:not(.pet) header{left:7px;right:7px}
+ html:not(.pet) h1{font-size:15px}
+ html:not(.pet) h1 svg,html:not(.pet) #unit{display:none}
+}
+@media(max-width:325px){.pet #unit{display:none}.pet .controls{gap:3px}.pet #counter{min-width:1ch}.pet #move{width:22px}}
+#skinPicker{width:min(94vw,660px,125vh);padding:0;margin:auto;border:3px solid var(--ink);border-radius:27px;max-width:98vw;max-height:96vh;overflow:auto;background:#fff9e9;color:var(--ink);box-shadow:0 7px var(--ink),0 20px 100px #26190344;cursor:default}
+#skinPicker::backdrop{background:#121e3a65;backdrop-filter:blur(5px)}
+.dresser{padding:clamp(13px,2.55vh,24px)}
+.dressTop{display:flex;align-items:center;gap:9px;margin-bottom:clamp(10px,2vh,18px)}
+#skinTitle{margin:0;font-size:clamp(18px,2.8vh,25px);font-weight:900;letter-spacing:-.025em;line-height:1.3}
+#skinClose{border:2px solid var(--ink);border-radius:50%;width:32px;height:32px;font:800 23px/1 var(--round);flex:none;background:#fff;box-shadow:0 2px var(--ink);margin-left:auto}
+#skinClose:hover{background:#ffd44c}
+#shortcutNote{font-size:13px;color:#5e594e;font-weight:600}
+.skinGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.6vh,15px)}
+.skinTile{position:relative;border:2px solid #d8d4c9;border-radius:17px;background:#fff;flex-direction:column;gap:5px;min-width:0;overflow:hidden;padding:10px 3px 9px}
+.skinTile img{width:min(99%,21vh,150px);aspect-ratio:1;min-height:0;object-fit:contain;pointer-events:none}
+.skinTile .skinName{display:flex;align-items:center;justify-content:center;gap:.39em;white-space:nowrap;line-height:1.25;font-weight:850;font-size:clamp(13px,2.2vh,18px)}
+.skinName b{font:bold .96em/1 var(--round);color:#716b60}
+.skinTile[aria-pressed=true]{background:#fff1b0;border-color:var(--ink);box-shadow:0 3px var(--ink)}
+.skinTile[aria-pressed=true] .skinName b{color:#ba4a15}
+.skinTick{position:absolute;top:8px;right:8px;width:26px;height:26px;display:none;border-radius:50%;background:var(--sun);border:2px solid var(--ink);z-index:2}
+.skinTile[aria-pressed=true] .skinTick{display:grid;place-items:center}
+.skinTick svg{width:76%;height:76%}
+@media(hover:hover){.skinTile:not([aria-pressed=true]):hover{border-color:var(--ink);background:#fff9df}}
+.skinTile:focus-visible{outline:3px solid #3360ed;outline-offset:2px}
+.skinTile:active{transform:translateY(2px)}
+@media(max-width:535px),(max-height:450px){
+ #shortcutNote{display:none}
+ #skinPicker{border-radius:21px;box-shadow:0 4px var(--ink)}
+ .dresser{padding:12px}
+ .skinGrid{gap:8px}
+ .skinTile{border-radius:12px;padding:7px 1px;gap:3px}
+ .skinTile .skinName{font-size:clamp(11px,3.4vw,15px)}
+ .skinTile img{width:min(95%,19vh)}
+ .skinTick{top:3px;right:3px;width:18px;height:18px;border-width:1.5px}
+}
+@media(max-width:420px) and (min-height:480px){
+ .skinGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .skinTile img{width:min(97%,19vh,117px)}
+ .skinTile .skinName{font-size:14px}
+}
+@media(max-height:320px) and (min-width:540px){
+ #skinPicker{width:94vw}
+ .skinGrid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .skinTile img{width:min(97%,32vh)}
+}
+.pet #skinPicker{width:min(95vw,400px);max-height:96vh;overflow:hidden;box-shadow:0 3px var(--ink);border-radius:16px;border-width:2px}
+.pet #skinPicker::backdrop{background:transparent;backdrop-filter:none}
+.pet .dresser{padding:7px 9px 10px}
+.pet .dressTop{margin-bottom:6px}
+.pet #skinTitle{font-size:14px;padding-left:3px}
+.pet #skinClose{width:22px;height:22px;font-size:17px;box-shadow:0 1px var(--ink)}
+.pet .skinGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pet .skinTile{padding:3px 0;gap:1px;border-radius:10px;border-width:1.5px}
+.pet .skinTile img{width:min(92%,calc(45vh - 48px))}
+.pet .skinTile .skinName{font-size:clamp(10px,3.3vw,13px)}
+.pet .skinTick{width:15px;height:15px;top:2px;right:2px}
+.pet .skinTile[aria-pressed=true]{box-shadow:0 2px var(--ink)}
+.pet .skinTile:focus-visible{outline:0}
+.pet #shortcutNote{display:none}
+@media(max-height:208px){.pet .dresser{padding:4px 6px 6px}.pet .dressTop{margin-bottom:4px}.pet .skinGrid{gap:4px}}
+/* The compact panel uses the space normally reserved for the floating toolbar. */
+.pet:has(#skinPicker[open]) #bar,.pet:has(#skinPicker[open]) #playfield{opacity:0!important;transition:none;pointer-events:none}

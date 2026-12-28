@@ -1,0 +1,85 @@
+#editZh{position:fixed;right:clamp(24px,4vw,70px);bottom:5.7vh;padding:9px 14px;gap:7px;background:#fffdf7;border:2.5px solid var(--ink);border-radius:24px;font-size:15px;box-shadow:0 3px var(--ink);z-index:2}
+#editZh svg{width:20px;height:20px}
+.pet #editZh,html[lang=en] #editZh{display:none}
+#editZh:hover{background:#ffe995}
+#editZh:active{box-shadow:0 1px var(--ink);transform:translateY(2px)}
+#booth{width:min(810px,95vw);max-width:100vw;max-height:94vh;margin:auto;padding:0;color:var(--ink);background:#fff9e9;border:3px solid var(--ink);border-radius:24px;box-shadow:0 7px var(--ink);cursor:auto}
+#booth::backdrop{background:#12203b80;backdrop-filter:blur(5px)}
+.boothWrap{display:flex;flex-direction:column;max-height:calc(94vh - 7px)}
+.bHeader,.bFooter,.bActions,.bTools,.bPrompt,.bProgress{display:flex;align-items:center;gap:12px}
+.bHeader{padding:15px 22px;border-bottom:3px solid var(--ink);justify-content:space-between;background:var(--sun)}
+.bHeader h2{font-size:23px;font-weight:950;margin:0;letter-spacing:-.8px}
+#booth button{font-size:14px;padding:9px 14px;background:white;border-radius:14px;border:2px solid var(--ink);font-weight:800;box-shadow:0 2px var(--ink);white-space:nowrap}
+#booth .bAccent{background:#ff7e46}
+#booth button:disabled{opacity:.40;cursor:default}
+#booth button:enabled:hover{background:#ffda68}
+#booth button:focus-visible{outline:3px solid #365dc8;outline-offset:-4px}
+#booth #bClose{border-radius:50%;width:34px;height:34px;font:900 25px/1 var(--round)}
+.bMain{display:grid;grid-template-columns:minmax(190px,30%) 1fr;min-height:0;overflow:auto}
+#bList{max-height:min(94vh - 145px,452px);overflow-y:auto;background:#fffef9;padding:9px 9px;border-right:2.5px solid var(--ink)}
+#booth #bList button{display:flex;gap:10px;align-items:center;justify-content:flex-start;padding:11px 10px;width:100%;border:none;box-shadow:none;border-radius:11px;text-align:left}
+#booth #bList button[aria-current=true]{background:#ffe596}
+#bList .cueNum{font:700 13px var(--round);color:#6c778b;min-width:22px}
+#bList b{margin-left:auto;color:#087160}
+.bSession{padding:21px 27px 14px;min-width:0;text-align:center;overflow-y:auto;max-height:min(94vh - 145px,452px)}
+.bProgress{justify-content:space-between;font-size:13px;color:#55617b}
+.bPrompt{justify-content:space-between;margin:23px 0 14px}
+#bLine{font-size:clamp(21px,3vw,30px);font-weight:950}
+#booth #bPrev,#booth #bNext{border-radius:50%;font:800 24px var(--round);height:32px;width:32px;box-shadow:none}
+#bFile{font-size:13px;color:#495976}
+#bFile,#bNotice{overflow-wrap:anywhere}
+.bWave{border-radius:13px;background:#162340;margin:12px 0 17px;padding:1px 8px}
+#waveform{width:100%;height:64px;display:block}
+.bActions,.bTools{justify-content:center}
+#booth .bActions button{padding:10px 21px;font-size:15px}
+#booth #bRemove,#booth .bTools button{padding:5px;border:0;background:none;box-shadow:none;color:#284997;font-weight:800;font-size:13px}
+#booth #bRemove{margin:6px auto 0;color:#8a4329;font-size:12px}
+#booth #bRemove:hover,#booth .bTools button:hover{text-decoration:underline}
+.bHelp,.bFooter p{font-size:13px;line-height:1.65;text-align:left;font-weight:500;color:#455471;margin:8px 0}
+#bNotice{font-size:12px;line-height:1.55;min-height:1.55em;color:#833618;margin-top:3px}
+.bFooter{padding:10px 20px;border-top:2.5px solid var(--ink);background:white}
+.bFooter p{margin-right:auto}
+@media(max-width:705px){
+#editZh{bottom:max(1.8vh,env(safe-area-inset-bottom));right:50%;transform:translateX(50%);font-size:13px;padding:6px 10px}
+#editZh:active{transform:translate(50%,2px)}
+#editZh svg{width:17px;height:17px}
+.bMain{display:block}.bHeader{padding:11px 15px}.bHeader h2{font-size:20px}
+#bList{display:flex;flex-wrap:nowrap;gap:5px;overflow-x:auto;border:none;border-bottom:2px solid var(--ink);padding:6px}
+#booth #bList button{padding:7px 9px;width:auto;flex:none;font-size:12px;gap:4px}
+.bSession{padding:14px;max-height:none;overflow:visible}
+.bPrompt{margin:13px 0}.bFooter{padding:10px;gap:8px;flex-wrap:wrap;justify-content:center}
+.bFooter p{line-height:1.45;min-width:100%;margin:1px auto;font-size:12px}
+#booth .bActions button{padding:9px 12px;font-size:13px}
+}
+@media(max-height:650px) and (min-aspect-ratio:1/1){
+#editZh{right:16px;bottom:16px;transform:none}
+}
+@media(max-height:510px){
+#bList{display:none}.bMain{display:block}.bSession{max-height:none;overflow:visible}
+.bHeader{padding:4px 12px}.bFooter{padding:6px 12px}.bFooter p{display:none}
+}
+
+#booth #bRecord.recording{color:white;background:#c11c3d}
+#booth #bRecord.recording::before{content:'';width:10px;height:10px;border-radius:2px;background:white;margin-right:6px}
+#booth [hidden]{display:none!important}
+#bList,.bSession,.bMain{touch-action:pan-y}
+@media(max-width:705px){#bList,#bList button{touch-action:pan-x}}
+@media (max-height:650px){
+ .bSession{padding:10px 15px 8px}
+ .bPrompt{margin:7px 0}
+ .bWave{margin:7px 0 10px}
+ #waveform{height:40px}
+ .bHelp{font-size:12px;margin:4px 0;line-height:1.45}
+ .bFooter p{margin:1px auto 1px 0}
+ #booth #bRemove{margin-top:4px}
+ .bHeader{padding:6px 15px}
+ .bFooter{padding:7px 12px}
+ .bProgress,#bFile{font-size:12px}
+}
+@media (max-height:650px) and (max-width:705px){
+ #bList{padding:4px}
+ #booth #bList button{padding:5px 7px}
+ .bFooter{gap:5px}
+ #booth .bFooter button{font-size:13px;padding:7px 10px}
+ #booth .bTools button{font-size:12px}
+}

@@ -1,0 +1,206 @@
+<svg id="scene" viewBox="0 0 900 545" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Codex 小机器人正在笔记本电脑前敲代码，右边是一条卷起的皮鞭">
+<defs>
+  <linearGradient id="glass" x1="0" y1="0" x2=".24" y2="1">
+    <stop stop-color="#273756"/><stop offset="1" stop-color="#0c152f"/>
+  </linearGradient>
+  <linearGradient id="case" x1="0" y1="0" x2=".3" y2="1">
+    <stop stop-color="white"/><stop offset=".72" stop-color="#f2f9ff"/><stop offset="1" stop-color="#c1daf8"/>
+  </linearGradient>
+  <linearGradient id="pc" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#91baff"/><stop offset="1" stop-color="#578afa"/>
+  </linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2=".1" y2="1">
+    <stop stop-color="#92ffff"/><stop offset="1" stop-color="#3cdfed"/>
+  </linearGradient>
+  <radialGradient id="eyeGlow"><stop stop-color="#21d9fa" stop-opacity=".38"/><stop offset="1" stop-color="#21d9fa" stop-opacity="0"/></radialGradient>
+  <path id="star" d="M0 -19Q3 -4 15 0Q3 3 0 19Q-3 4 -15 0Q-3 -4 0 -19Z" fill="#ffcf3b" stroke="#15213b" stroke-linejoin="round" stroke-width="3.6"/>
+  <pattern id="dotted" width="6.5" height="6.5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#213997" opacity=".32"/></pattern>
+  <pattern id="sprinkle" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#ff6533" opacity=".55"/></pattern>
+  <g id="glove" class="baseInk">
+    <path d="M-31 -5q0-21 17-25t27 9q17 0 19 15v18q-2 13-17 12l-30-1q-14-1-17-11z" fill="#b1c7f7"/>
+    <path d="M-28 0q1-23 24-24 14 0 16 10 15 0 15 12v5q-5 6-13 6h-27q-15 0-15-9" fill="#fff" stroke="none"/>
+    <path d="M-11 8v11m20-11v12" stroke-width="4.4"/>
+  </g>
+  <g id="ear" class="baseInk">
+    <rect x="-23" y="-43" width="50" height="86" rx="21" fill="#3457bc"/>
+    <path d="M-2-39H4q12 0 12 18v42q0 16-12 18H-9q-13-5-13-17v-44q0-15 20-17" stroke="none" fill="#508aff"/>
+    <path d="M-13 -3v-14q0-12 10-13" stroke="#bce6ff" stroke-width="5"/>
+    <path d="M-10 14h4m-4 9h4" stroke-width="4.5"/>
+  </g>
+  <g id="eye">
+    <ellipse rx="43" ry="54" fill="url(#eyeGlow)"/>
+    <rect x="-14.5" y="-27" width="29" height="54" rx="14.5" fill="url(#light)"/>
+    <rect x="-8" y="-20" width="11" height="14" rx="5.5" fill="#e2ffff"/>
+  </g>
+  <g id="boltIcon" stroke="#15213b" stroke-linejoin="round"><path d="M0 -20 -14 4h11l-4 16 22-26H4l7-14Z" fill="#ffcf3b" stroke-width="3.7"/></g>
+</defs>
+<!-- Ground and scattered graphic punctuation -->
+<g id="ground">
+ <ellipse cx="427" cy="467" rx="317" ry="23" fill="#cb8127" opacity=".18" class="webOnly"/>
+ <ellipse cx="415" cy="467" rx="270" ry="15" fill="#15213b" opacity=".17" class="petOnly"/>
+ <g class="baseInk webOnly" stroke-width="4.5"><path d="M117 466H704m16 0h29M92 466h7"/><path d="M180 481h85m20 0h10m251-1h76" opacity=".62" stroke-width="3.6"/></g>
+ <ellipse cx="408" cy="461" rx="185" ry="11" fill="#15213b" opacity=".42"/>
+ <g id="decor">
+ <use href="#star" transform="translate(158 256) rotate(11) scale(.87)"/>
+ <use href="#star" transform="translate(195 231) scale(.46)"/>
+ <use href="#star" transform="translate(574 104) rotate(12) scale(.73)"/>
+ <use href="#star" transform="translate(622 361) rotate(12) scale(.95)"/>
+ </g>
+</g>
+<g id="shake" class="baseInk">
+ <!-- Coiled charging lead and plug -->
+ <g id="lead">
+  <path d="M498 400c72 31 100-48 86-77-8-19-31-12-34 7-4 26 55 49 34 100-8 19-36 30-14 31h66" stroke-width="12"/>
+  <path d="M498 400c72 31 100-48 86-77-8-19-31-12-34 7-4 26 55 49 34 100-8 19-36 30-14 31h66" stroke="#53648d" stroke-width="4"/>
+  <g transform="translate(639 451) rotate(-11)">
+    <path d="M6-7h21M6 6h21" stroke-width="5.5"/>
+    <rect x="-25" y="-8" width="17" height="16" rx="4" fill="#526795" stroke-width="4.2"/>
+    <path d="M-15-2q1-11 14-12H9v28H-1q-14-2-14-16Z" fill="#517ef6" stroke-width="5"/>
+    <path d="M-7-6h8" stroke="white" stroke-width="3.4"/>
+  </g>
+ </g>
+ <!-- Steam and coffee -->
+ <g id="steam" stroke-width="5.8" stroke="#a66b30" opacity=".64">
+  <path id="steamA" d="M163 393c-18-21 16-27 2-49"/>
+  <path id="steamB" d="M185 390c-8-14 11-19 3-32"/>
+ </g>
+ <g id="cup">
+  <path d="M152 422c-43-26-51 29 5 31l-1-11c-31 0-31-24-3-9" fill="#ffbd31" stroke-width="5.6"/>
+  <path d="M142 408h69l-4 42q-1 15-15 15h-30q-15 0-16-16Z" fill="#ffc639"/>
+  <path d="M148 438q7 20 31 18 21-2 25-33l-1 24q-1 15-13 15h-29q-11-1-12-14Z" stroke="none" fill="#f08822"/>
+  <path d="M153 424l1 15" stroke="#fff5b6" stroke-width="4.6"/>
+  <ellipse cx="176.5" cy="408" rx="34.5" ry="8.5" fill="#ffe581" stroke-width="4.8"/>
+  <path d="M149 411q25-9 55 0-13 7-55 0" stroke="none" fill="#75412b"/>
+  <path d="M174 432c-8-10-17 3 5 16 22-13 12-26 4-16l-4 4Z" fill="#fff9e7" stroke-width="3.5"/>
+ </g>
+ <!-- Little work boots -->
+ <g id="boots">
+  <path d="M366 411q-29-20-71-5l-27 27 27 17h87m70-39q37-22 73-6l28 27-19 19h-88" fill="#455989"/>
+  <g id="bootL">
+   <path d="M286 407c-16-21-55-8-54 22 0 16 5 33 19 34h41q18-6 12-23Z" fill="#466efa"/>
+   <path d="M235 433c2 13 4 26 18 26h39q9-4 9-14c-21 5-54 2-66-12" stroke="none" fill="#2847ae"/>
+   <path d="M242 424q2-14 13-15" stroke="#bde6ff"/>
+   <path d="M242 448q17 3 49 1" stroke-width="4.4"/>
+  </g>
+  <use href="#bootL" transform="translate(816 0) scale(-1 1)"/>
+ </g>
+ <g id="bot">
+  <path d="M339 303h129q56 62 17 111-16 16-65 19h-39q-57-5-60-36-7-52 18-94" fill="url(#case)"/>
+  <path d="M341 325q51 56 140 19l-9-30H353Z" fill="#839bcb" stroke="none"/>
+  <path d="M355 318q5 30 47 30t45-30" fill="#ff6d3c"/>
+  <path d="M390 344h26l10 38-18 18-22-20Z" fill="#ff6a34" stroke-width="5"/>
+  <g id="arms">
+   <path d="M325 340q-35 4-48 37M490 341q38 1 44 38" stroke-width="40"/>
+   <path d="M325 340q-35 4-48 37M490 341q38 1 44 38" stroke="#567bc5" stroke-width="27"/>
+   <path d="m301 341 12 19m-28-4 15 15m199-14 10-16m13 12-10 18" stroke-width="5.5"/>
+  </g>
+  <g id="head">
+   <g id="antenna">
+    <path d="M403 154l-1-32-18-35" stroke-width="10"/>
+    <path d="M403 140l-1-18-14-29" stroke="#6e91c9" stroke-width="3.5"/>
+    <rect x="381" y="121" width="48" height="25" rx="10" fill="#477afa"/>
+    <circle cx="382" cy="78" r="19.5" fill="#ff6833"/>
+    <path d="M367 81q12 13 29-5-4 26-24 12" fill="#de4124" stroke="none"/>
+    <path d="M372 76q0-6 8-8" stroke="#fff4c9" stroke-width="5"/>
+    <g id="ping" stroke-width="5"><path d="m349 67-12-6m30-13-6-12m40 13 7-10"/></g>
+   </g>
+   <use href="#ear" transform="translate(270 237)"/>
+   <use href="#ear" transform="translate(544 237) scale(-1 1)"/>
+   <path d="M346 135H473Q548 135 550 206V270Q550 336 481 339H345Q271 339 269 268V207Q269 136 346 135Z" fill="#547ef6" stroke-width="7.8"/>
+   <path d="M342 136h116q70 0 74 71l1 59q-1 68-68 70H341q-72-1-72-72v-56q-1-72 73-72" fill="url(#case)" stroke-width="6.8"/>
+   <path d="M275 274q16 43 71 45h115q44-1 67-41-11 55-65 55H343q-62-2-68-59" stroke="none" fill="#9ab7e6"/>
+   <path d="M300 159q17-19 55-18h110q43 0 59 45-18-32-63-32H355q-36 0-55 5" fill="white" stroke="none"/>
+   <path d="M285 220q0-50 58-51h112q58 0 59 54v31q0 51-58 51H341q-56 0-56-53Z" fill="#6e92c6" stroke-width="6.3"/>
+   <path d="M288 224q1-47 55-47h111q56 0 57 48v30q-1 47-55 47H341q-53 0-53-47Z" fill="url(#glass)" stroke-width="3.3"/>
+   <path d="M302 195q15-18 47-16h30l-84 91q-12-51 7-75m-1 85 92-101h15l-100 109Z" fill="white" stroke="none" opacity=".055"/>
+   <path d="M300 215q4-25 32-27m10 0h8" stroke="#58718f" stroke-width="5"/>
+   <path d="M503 261q-4 21-26 29" stroke="#354268" stroke-width="4"/>
+   <g id="face">
+    <g id="normalEyes" stroke="none"><use href="#eye" x="347" y="236"/><use href="#eye" x="450" y="236"/></g>
+    <g id="ouchEyes" stroke="#73fcf5" stroke-width="10"><path d="m332 216 30 20-30 21m133-41-30 20 30 21"/></g>
+    <g id="panicEyes" stroke="#73fcf5" stroke-width="9"><path d="m334 222 27 29m0-29-27 29m103-29 27 29m0-29-27 29"/></g>
+    <path id="smile" d="M385 257q13 17 28 0" stroke="#6cf9f2" stroke-width="6.8"/>
+    <ellipse id="mouth" cx="399" cy="262" rx="11" ry="14" fill="#ff7b56" stroke="#ffe1cd" stroke-width="4"/>
+    <path d="m318 263-4 8m14-8-4 8m152-8-4 8m14-8-4 8" stroke="#ff907a" stroke-width="5"/>
+   </g>
+   <path d="M353 319h16m7 0h4" stroke="#718abb" stroke-width="4.2"/>
+   <path d="m489 315 9-4" stroke="#4387fc" stroke-width="5.6"/>
+   <g id="sweat" fill="#6ce4ff" stroke-width="5">
+     <path d="M514 157q3-21 31-36 5 34-12 44-15 8-19-8Z"/>
+     <path d="m532 148 5-12" stroke="white" stroke-width="4"/>
+   </g>
+  </g>
+  <g id="handL"><use href="#glove" transform="translate(292 381) rotate(-21)"/></g>
+  <g id="handR"><use href="#glove" transform="translate(524 382) rotate(22) scale(-1 1)"/></g>
+ </g>
+ <!-- Laptop, stickers and lights -->
+ <g id="laptop">
+  <path d="M291 443l-17-91q-2-17 15-17h220q18 0 16 17l-13 97Z" fill="#3358ba" stroke-width="6.5"/>
+  <path d="M293 447l-19-96q-2-16 14-16h212q18 0 15 17l-14 95Z" fill="url(#pc)" stroke-width="6.2"/>
+  <path d="M280 362q-7-23 10-23h210q12 0 12 11H291q-11 0-11 12" fill="#cde9ff" stroke="none"/>
+  <path d="M292 390l-4-25m7 40-1-5" stroke="#bedcff" stroke-width="4.6"/>
+  <path d="M363 444q98-28 144-78l-10 78Z" fill="url(#dotted)" stroke="none"/>
+  <g transform="translate(397 392) rotate(-3)">
+   <path d="M-54-23h108q10 0 10 12v22q0 12-12 12H-53q-11 0-11-11v-24q0-11 10-11Z" fill="#fffef6" stroke-width="3.8"/>
+   <path d="m-51-8 8 8-8 8m11 0h8" stroke-width="4.2"/>
+   <text x="12" y="9" text-anchor="middle" fill="#15213b" stroke-width=".8" font-family="Arial Rounded MT Bold,Trebuchet MS,sans-serif" font-weight="900" font-size="26" letter-spacing="-1">Codex</text>
+  </g>
+  <use href="#boltIcon" transform="translate(483 361) rotate(14) scale(.73)"/>
+  <path d="M280 441h259q1 23-20 24H302q-18 0-22-24Z" fill="#3157ca"/>
+  <path d="M278 441h234q0 21-19 23H300q-20-1-22-23Z" fill="#a4c5fe" stroke-width="5.2"/>
+  <path d="M283 445h224" stroke="white" stroke-width="3.5"/>
+  <path d="M364 441h67q-1 10-11 10h-47q-8 0-9-10Z" fill="#4969ac" stroke-width="4.4"/>
+  <path d="M307 453h9m8 0h1" stroke-width="4"/>
+  <path d="M464 453h18" stroke="#15213b" stroke-width="7.5"/><path id="led" d="M464 453h18" stroke="#61ffc0" stroke-width="3.2"/>
+ </g>
+ <g id="keys" stroke-width="5.4">
+   <path d="m246 361-15-9m19-4-5-13m313 34 18-5m-22-10 11-12"/>
+ </g>
+</g>
+<!-- Balloon -->
+<g id="bubble" transform="rotate(-7 184 140)" class="baseInk" stroke-width="5.6">
+ <path d="M109 104H227q36 0 36 34 0 22-23 31l9 23-40-19H109q-36 0-36-35 0-34 36-34Z" fill="#15213b" transform="translate(2 4)"/>
+ <path d="M109 104H227q36 0 36 34 0 22-23 31l9 23-40-19H109q-36 0-36-35 0-34 36-34Z" fill="#fffef9"/>
+ <text id="dialog" class="caption" x="167" y="148" text-anchor="middle">还在思考…</text>
+</g>
+<g id="lines" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
+<g id="whip" class="baseInk">
+ <g id="rope"></g>
+ <g id="handle">
+  <!-- Pivot at the butt of the handle. Local negative y points to the lash. -->
+  <path d="M0-2Q-15 34 6 47C34 66 33 11 4-1" stroke-width="10"/>
+  <path d="M0-2Q-15 34 6 47C34 66 33 11 4-1" stroke="#c06538" stroke-width="3.8"/>
+  <path d="M-11-122-8-143Q0-152 8-143L11-122Z" fill="#9e4527"/>
+  <path d="M-14-120H14L18-4H-18Z" fill="#84351f"/>
+  <path d="M-10-118H6L9-4H-13Z" stroke="none" fill="#dc6336"/>
+  <g stroke-width="4.3" stroke="#58252a">
+   <path d="m-13-111 27 20m-27 0 28 21m-29 0 29 22m-30 0 30 21m-31 0 26 18"/>
+   <path d="m13-111-27 20m28 0-28 21m29 0-30 22m30 0-31 21m32 0-26 18"/>
+  </g>
+  <path d="m-7-108-2 89" stroke="#ffa164" stroke-width="3.3" opacity=".8"/>
+  <rect x="-18" y="-131" width="36" height="21" rx="6" fill="#ffb72e" stroke-width="5.7"/>
+  <path d="M-10-124H3" stroke="#fff5ae" stroke-width="4"/>
+  <path d="M-18-109H18" stroke-width="5"/>
+  <rect x="-22" y="-16" width="44" height="23" rx="7" fill="#ffb52c" stroke-width="6"/>
+  <path d="M-14-8H0" stroke="#fff5ae" stroke-width="4.4"/>
+  <path d="M-12-1H14" stroke="#ee7621" stroke-width="3.5"/>
+ </g>
+</g>
+<g id="particles"></g>
+<g id="burst">
+ <g id="impactStar" class="baseInk" stroke-width="6">
+  <path d="M-24-46 -16-120 10-59 55-99 38-38 112-57 56-9 101 8 47 18 82 69 20 43 -2 109 -21 46 -68 72 -50 19 -110 12 -49-12 -87-72Z" fill="#ff7632"/>
+  <path d="M-12-29-12-84 4-30 33-60 21-22 76-40 29-4 71 5 23 11 54 43 9 24-3 73-12 24-45 50-31 7-75 8-24-8-56-43Z" stroke="none" fill="#ffe331"/>
+  <path d="M0-41 8-12 40-21 19 1 35 18 5 11-7 43-12 5-47 3-17-9-31-27-6-16Z" fill="#fffde3" stroke="none"/>
+ </g>
+ <g id="smack" transform="rotate(12)" font-weight="1000" font-size="77" font-family="PingFang SC, Microsoft Yahei, sans-serif" stroke-linejoin="round" text-anchor="middle">
+  <text x="3" y="33" stroke="#15213b" stroke-width="16" fill="#15213b">啪!</text>
+  <text x="0" y="27" stroke="#15213b" stroke-width="15" fill="#fffcda">啪!</text>
+  <text x="0" y="27" stroke="#fffcda" stroke-width="3" fill="#fffcda">啪!</text>
+ </g>
+</g>
+<g id="combo" transform="translate(685 85) rotate(9)" text-anchor="middle" font-size="38" font-style="italic">
+ <text stroke="#15213b" stroke-width="11" y="3"></text>
+ <text stroke="#ffcf3b" stroke-width="1.6" fill="#ffcf3b"></text>
+</g>
+</svg>

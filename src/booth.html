@@ -1,0 +1,26 @@
+<button id="editZh" type="button" title="录制或导入中文台词"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.7" fill="none" stroke-linecap="round"><path d="M3 10v4m4.5-8v12M12 3v18m4.5-14v10m4.5-7v4"/></svg>中文配音</button>
+<dialog id="booth" aria-label="中文配音">
+ <div class="boothWrap">
+ <div class="bHeader"><h2>给 Codex 配音</h2><button type="button" id="bClose" aria-label="关闭配音面板">×</button></div>
+ <div class="bMain">
+  <nav id="bList" aria-label="中文台词"></nav>
+  <section class="bSession">
+    <div class="bProgress"><span id="bIdx"></span><span id="bCount"></span></div>
+    <div class="bPrompt"><button id="bPrev" type="button" aria-label="上一句">‹</button><b id="bLine"></b><button id="bNext" type="button" aria-label="下一句">›</button></div>
+    <div id="bFile" aria-live="polite"></div>
+    <div class="bWave"><canvas id="waveform" height="168" width="830"></canvas></div>
+    <div class="bActions">
+     <button id="bRecord" class="bAccent" type="button">开始录音</button><button id="bHear" type="button">试听</button><button id="bTry" type="button">试演</button>
+    </div>
+    <button type="button" id="bRemove">移除这句录音</button>
+    <p class="bHelp">点击“开始录音”并允许麦克风，读完点停止。每句最多 4 秒，录好一句就能试演。未配音的句子保留原来的叫声。</p>
+    <div class="bTools"><button id="bImport" type="button">导入录音</button><button id="bBatch" type="button">批量导入</button><button id="bLoad" type="button">载入配音包</button></div>
+    <input type="file" hidden id="bAudio" accept="audio/*,.wav,.m4a,.mp3,.aac,.ogg,.flac">
+    <input type="file" hidden id="bPack" accept=".json,application/json">
+    <div id="bNotice" aria-live="polite"></div>
+  </section>
+ </div>
+ <div class="bFooter"><p>录音仅在本机处理。下载配音包后，可在 Mac 小窗右键导入。</p>
+ <button id="bSave" type="button">下载配音包</button><button class="bAccent" id="bDone" type="button">完成</button></div>
+ </div>
+</dialog>

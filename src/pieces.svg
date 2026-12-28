@@ -1,0 +1,47 @@
+<defs>
+ <linearGradient id="brass">
+   <stop stop-color="#b54610"/><stop offset=".09" stop-color="#eb7818"/><stop offset=".23" stop-color="#ffcb45"/><stop offset=".32" stop-color="#fff7b5"/><stop offset=".5" stop-color="#ffbf26"/><stop offset=".78" stop-color="#f3800c"/><stop offset=".94" stop-color="#d95b17"/><stop offset="1" stop-color="#ffbf44"/>
+ </linearGradient>
+ <linearGradient id="hide">
+   <stop stop-color="#442333"/><stop offset=".09" stop-color="#9a452a"/><stop offset=".26" stop-color="#fb9657"/><stop offset=".5" stop-color="#be5224"/><stop offset=".85" stop-color="#602531"/><stop offset="1" stop-color="#b8542a"/>
+ </linearGradient>
+ <linearGradient id="hideBraid" x1="0" y1="1" x2=".45" y2="0"><stop stop-color="#b44b28"/><stop offset=".47" stop-color="#93311a"/><stop offset="1" stop-color="#ce672d"/></linearGradient>
+ <radialGradient id="floorShadow"><stop stop-color="#0f1938" stop-opacity=".57"/><stop offset=".7" stop-color="#101c41" stop-opacity=".26"/><stop offset="1" stop-color="#182655" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cable" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#7494c9"/><stop offset=".32" stop-color="#233975"/><stop offset="1" stop-color="#15234f"/></linearGradient>
+ <linearGradient id="glyph" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6f5ff"/></linearGradient>
+ <linearGradient id="drop" x1=".25" y1="0" x2=".55" y2="1"><stop stop-color="#d9faff"/><stop offset=".36" stop-color="#75eaff"/><stop offset=".88" stop-color="#00a8ff"/><stop offset="1" stop-color="#306cde"/></linearGradient>
+ <g id="tinyGlint" fill="#ffe689"><path d="M0-14Q2-2 11 0Q2 2 0 14Q-2 2 -11 0Q-2-2 0-14Z"/></g>
+</defs>
+<g id="ground" stroke="none">
+ <ellipse cx="155" cy="467" rx="61" ry="11" fill="url(#floorShadow)" opacity=".6"/>
+ <ellipse cx="596" cy="468" rx="79" ry="8" fill="url(#floorShadow)" opacity=".41"/>
+ <g id="decor">
+  <use href="#tinyGlint" transform="translate(149 255) rotate(8) scale(1.26)" stroke="#d77d18" stroke-width="1.7"/>
+  <use href="#tinyGlint" transform="translate(175 231) scale(.59)" stroke="#de821a" stroke-width="1.6"/>
+  <use href="#tinyGlint" transform="translate(608 85) rotate(13) scale(1.15)" stroke="#eb9b24" stroke-width="1.7"/>
+ </g>
+</g>
+<g id="shake" stroke-linecap="round" stroke-linejoin="round">
+ <g id="lead" fill="none">
+  <path d="M524 414C587 445 608 336 578 339C538 343 608 400 598 438Q588 463 625 458" stroke="#142656" stroke-width="10.5"/>
+  <path d="M524 411C587 442 608 333 578 336C538 340 608 397 598 435Q588 460 625 455" stroke="#81aaff" stroke-width="2.4"/>
+  <g transform="translate(637 452) rotate(-16)">
+   <rect x="5" y="-7" width="24" height="14" rx="4.5" fill="#9aacbf" stroke="#47567b" stroke-width="2.2"/>
+   <path d="M11-4H25" stroke="#eaf2ff" stroke-width="3.5"/>
+   <rect x="-24" y="-6" width="18" height="12" rx="5" fill="#2b4483"/>
+   <rect x="-13" y="-12" width="27" height="24" rx="7" fill="url(#cable)" stroke="#1c2c55" stroke-width="1.8"/>
+   <path d="M-6 0H3" stroke="#4deafa" stroke-width="3"/>
+  </g>
+ </g>
+ <g id="steam" stroke="#b3927d" stroke-linecap="round" fill="none" stroke-width="4.2">
+  <path d="M145 369c-15-19 16-26 1-46"/><path d="M166 371c-8-15 15-21 4-33"/>
+ </g>
+ <g id="cup">
+   {{mug}}
+   <path d="M157 446C140 434 142 426 149 426Q154 426 157 431Q160 425 165 426C173 427 175 434 157 446Z" fill="#fff7dc" transform="rotate(-4 157 435)"/>
+ </g>
+ {{models}}
+ <g id="keys" transform="translate(0 5)" stroke="#ff9740" stroke-width="5.6" fill="none">
+  <path d="m232 359-14-8m22-4-5-13m341 34 13-7m-18-7 7-14"/>
+ </g>
+</g>
